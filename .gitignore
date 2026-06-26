@@ -1,0 +1,12 @@
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Data (never commit HRS data)
+data/*.dta
+data/*.csv
+data/*.sav
+
+# Outputs
+output/
